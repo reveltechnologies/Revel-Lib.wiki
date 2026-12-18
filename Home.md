@@ -9,3 +9,6 @@ Welcome to the **Revel Lib** documentation! Revel Lib is a cross-loader Minecraf
 - [Custom Items](Custom-Items)
 - [Creative Tabs](Creative-Tabs)
 - [Sounds & Particles](Sounds-and-Particles)
+- [Block Entities & Dynamic Rendering](Block-Entities-and-Rendering)
+- [Capabilities, Wires & Block Graphs](Capabilities-and-Wires)
+- [UI & Screens](UI-and-Screens)
