@@ -1,1 +1,10 @@
-Welcome to the Revel-Lib wiki!
+# Revel Lib Documentation
+
+Welcome to the **Revel Lib** documentation! Revel Lib is a cross-loader Minecraft library mod providing a unified Java API (`common-api`) across Forge, NeoForge, and Fabric.
+
+## Pages
+
+- [Getting Started](Getting-Started)
+- [Custom Blocks](Custom-Blocks)
+- [Custom Items & Creative Tabs](Custom-Items)
+- [Sounds & Particles](Sounds-and-Particles)
