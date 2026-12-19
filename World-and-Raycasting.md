@@ -16,6 +16,7 @@
 | `getSkyLight(pos)` / `getBlockLight(pos)` | `int` | Light levels (`0`–`15`). |
 | `getRedstoneSignal(pos)` | `int` | Incoming redstone power (`0`–`15`). |
 | `getBlockId(pos)` | `ResourceId` | Block ID at `pos`. |
+| `getBlockState(pos)` | `BlockStateSnapshot` | Snapshot of custom block state properties at `pos`. |
 | `isAir(pos)` / `isBlockSolid(pos)` / `isBlockOpaque(pos)` | `boolean` | Block state checks at `pos`. |
 | `getBlockEntity(pos)` | `Optional<BlockEntityInstance>` | Block entity at `pos` if present. |
 | `getCapability(pos, capId, side)` | `Optional<T>` | Queries a sided capability on the block entity at `pos`. |
@@ -24,6 +25,7 @@
 ## World Mutations & Effects
 
 - `setBlock(pos, blockId)` — Replaces the block at `pos`.
+- `setBlockStateProperty(pos, property, value)` — Updates a single `BlockStateProperty` on the block at `pos`.
 - `markDirty(pos)` — Marks the block entity for saving.
 - `syncBlockEntity(pos)` — Triggers a `writeSyncData` / `readSyncData` sync to tracking clients.
 - `playSound(pos, soundId, volume, pitch)` — Plays a sound at `pos`.
