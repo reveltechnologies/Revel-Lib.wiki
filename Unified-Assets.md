@@ -51,11 +51,38 @@ BlockSettings.builder()
 ResourceId topModel = BlockbenchModelSpec.partModelId(SOLAR_PANEL_ID, "top");
 ```
 
+### Zero-JSON Standard Block & Item Shortcuts
+
+For standard shapes and 2D items, you don't need any `.json` file at all — just drop your `.png` into `assets/<modid>/revel/` and use the one-liner shortcuts:
+
+```java
+// Solid full block (with optional state-based texture switching)
+BlockSettings.builder()
+        .model(BlockModelSpec.cubeAll(ResourceId.of("mymod", "revel/lamp_on"))
+                .withStateTexture("lit", "false", ResourceId.of("mymod", "revel/lamp_off"))
+                .withStateTexture("lit", "true", ResourceId.of("mymod", "revel/lamp_on")))
+        .build();
+
+// Other zero-JSON block shapes:
+// .orientable(front, side, top)
+// .slabModel(texture)
+// .stairsModel(texture)
+// .wallModel(texture)
+// .fenceModel(texture)
+// .carpetModel(texture)
+// .crossModel(texture)
+// .surfaceWireModel()
+
+// 2D flat or handheld items (auto-uses assets/<modid>/revel/<path>.png):
+ItemSettings.builder().flatIcon(GEM_ID).build();
+ItemSettings.builder().handheldIcon(WRENCH_ID).build();
+```
+
 ### Redstone-Style Surface Wire (Zero JSON Files Required)
 
 ```java
 BlockSettings.builder()
-        .model(BlockModelSpec.surfaceWire())
+        .surfaceWireModel()
         .placedByItem(ResourceId.minecraft("lapis_lazuli")) // auto-defaults loot to drop lapis_lazuli!
         .tintProvider(state -> ...)
         .build();

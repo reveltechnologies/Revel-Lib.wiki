@@ -14,7 +14,7 @@
 | `getSunAngle()` | `float` | Sun angle in degrees. |
 | `canSeeSky(pos)` | `boolean` | Whether the position has direct sky access. |
 | `getSkyLight(pos)` / `getBlockLight(pos)` | `int` | Light levels (`0`–`15`). |
-| `getRedstoneSignal(pos)` | `int` | Incoming redstone power (`0`–`15`). |
+| `getRedstoneSignal(pos)` / `getRedstoneSignal(pos, side)` | `int` | Incoming redstone power (`0`–`15`), total or from a specific `Direction`. |
 | `getBlockId(pos)` | `ResourceId` | Block ID at `pos`. |
 | `getBlockState(pos)` | `BlockStateSnapshot` | Snapshot of custom block state properties at `pos`. |
 | `isAir(pos)` / `isBlockSolid(pos)` / `isBlockOpaque(pos)` | `boolean` | Block state checks at `pos`. |
