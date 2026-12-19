@@ -23,6 +23,8 @@ You can set `shape(outline)` and optionally override `collisionShape(...)` and `
 - `BlockModelSpec.cubeColumn(side, end)`
 - `BlockModelSpec.cubeBottomTop(side, bottom, top)`
 - `BlockModelSpec.cross(texture)`
+- `BlockModelSpec.surfaceWire()` (auto-generates redstone-style multipart blockstate with zero JSONs)
+- `BlockModelSpec.blockbench(BlockbenchModelSpec)` (single-folder Blockbench `.json` + `.png` with group splitting, auto blockstate, and auto item model)
 - `BlockModelSpec.custom(modelId)` or `BlockModelSpec.custom(modelId, texturesMap)`
 
 `BlockRenderLayer`: `SOLID`, `CUTOUT`, `CUTOUT_MIPPED`, `TRANSLUCENT`.
@@ -49,4 +51,4 @@ BlockSoundGroup customSounds = BlockSoundGroup.custom(
 - **Strength & Mining**: `strength(destroyTime, explosionResistance)`, `instabreak()`, `indestructible()`, `requiresCorrectToolForDrops()`, `miningTool(MiningTool)`, `miningTier(MiningTier)`.
 - **Physics & World**: `lightLevel(0..15)`, `lightLevelProvider(ToIntFunction<BlockStateSnapshot>)`, `friction(float)`, `speedFactor(float)`, `jumpFactor(float)`, `noOcclusion()`, `noCollision()`, `replaceable()`, `ignitedByLava()`, `randomTicks()`, `dynamicShape()`, `mapColorRgb(int)`, `pushReaction(PushReaction)`.
 - **Visuals & Audio**: `shape(BlockShape)`, `collisionShape(...)`, `interactionShape(...)`, `shapeProvider(BlockShapeProvider)`, `model(BlockModelSpec)`, `renderLayer(BlockRenderLayer)`, `tintProvider(ToIntFunction<BlockStateSnapshot>)`, `soundGroup(BlockSoundGroup)`, `breakParticleTexture(ResourceId)`, `addAmbientParticle(ParticleSpawnSpec)`.
-- **State, Entities, UI & Items**: `addStateProperty(BlockStateProperty<?>)`, `blockEntity(ResourceId)`, `screen(ResourceId)`, `connection(BlockConnectionSpec)`, `registerBlockItem(boolean)`, `placedByItem(ResourceId)`, `blockItemSettings(ItemSettings)`, `creativeTab(ResourceId)`, `behavior(BlockBehavior)`.
+- **State, Entities, UI & Items**: `addStateProperty(BlockStateProperty<?>)`, `blockEntity(ResourceId)`, `screen(ResourceId)`, `connection(BlockConnectionSpec)`, `loot(BlockLootSpec)` / `dropsSelf()` / `dropsItem(ResourceId)` / `dropsNothing()`, `registerBlockItem(boolean)`, `placedByItem(ResourceId)`, `blockItemSettings(ItemSettings)`, `creativeTab(ResourceId)`, `behavior(BlockBehavior)`.

@@ -13,3 +13,4 @@
 - [Capabilities, Wires & Block Graphs](Capabilities-and-Wires) — Sided capabilities, `BlockConnectionSpec` (`SURFACE_WIRE` / `PIPE_3D`), and `findConnectedBlocks`.
 - [World & Raycasting](World-and-Raycasting) — `WorldAccess` (time, weather, sun angle, light, redstone), `Vec3`, `RayFilter`, `RayHitResult`, `isAngleClear`, and `isDirectionClear`.
 - [UI, Screens & Networking](UI-and-Screens) — `ScreenHandler`, `ScreenSettings`, all `UiWidget` types, `NetworkService`, and `PacketHandler`.
+- [Unified Assets & Auto-Resources](Unified-Assets) — Single-folder `assets/<modid>/revel/` Blockbench models & PNGs (`BlockbenchModelSpec`), `BlockModelSpec.surfaceWire()`, declarative `BlockLootSpec`, and `AutoResourceGenerator`.
