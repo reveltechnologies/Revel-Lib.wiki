@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/reveltechnologies/Revel-Lib/common-api/docs/images/revel_lib_banner.png" alt="Revel Lib" width="460" />
+  <a name="revel-wiki-banner"><img src="https://raw.githubusercontent.com/reveltechnologies/Revel-Lib/common-api/docs/images/revel_wiki_banner.png" alt="Revel Wiki" width="460" /></a>
 </p>
 
 # Revel Lib Documentation
